@@ -1,0 +1,21 @@
+<html>
+<head>
+    <title>Multiplication Table</title>
+</head>
+<body>
+<h2>Multiplication Table</h2>
+<input type="text" id="num">
+<button onclick="showTable()">Generate Table</button>
+<p id="result"></p>
+<script>
+function showTable() {
+var n = document.getElementById("num").value;
+var text = "Multiplication Table for " + n + "<br>";
+for (var i = 1; i <= 10; i++) {
+text = text + n + " x " + i + " = " + (n * i) + "<br>";
+}
+document.getElementById("result").innerHTML = text;
+}
+</script>
+</body>
+</html>
